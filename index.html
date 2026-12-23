@@ -561,9 +561,23 @@ src="https://www.facebook.com/tr?id=2287378818333997&ev=PageView&noscript=1"
       setTimeout(()=>pollOrderStatus(clientOrderId,0),600);
     });
 
-    // Old iframe postMessage is intentionally not used as the primary order
-    // result. This prevents the submit button from getting stuck on a loading
-    // message when Apps Script's iframe response is delayed.
+    // Use the iframe response for immediate backend errors/duplicate IDs.
+    // Successful orders are still confirmed by polling the Orders sheet.
+    window.addEventListener('message', function(event){
+      const data = event && event.data;
+      if(!data || data.type !== 'safe-care-order') return;
+      if(data.status === 'error' || data.status === 'duplicate'){
+        clearTimeout(statusPollTimer);
+        form.classList.remove('loading');
+        submitting = false;
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'অর্ডার Submit করুন →';
+        success.innerHTML = data.status === 'duplicate'
+          ? '⚠️ এই Transaction ID দিয়ে আগে একটি অর্ডার করা হয়েছে। আগের Order ID: <b>' + String(data.orderId || '') + '</b>'
+          : '❌ অর্ডার জমা হয়নি। ' + String(data.message || 'তথ্য যাচাই করে আবার চেষ্টা করুন।');
+        success.classList.add('show');
+      }
+    });
 
     /* ================= META PIXEL EVENT TRACKING ================= */
     // Pixel-only tracking. This block is intentionally placed at the END of
