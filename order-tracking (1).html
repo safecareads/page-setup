@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="bn">
+<head>
+
+ <!-- ===== SAFE CARE SOCIAL MEDIA PREVIEW ===== -->
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Safe Care — Facebook Follower Order Tracking">
+<meta property="og:description" content="Safe Care Advertising Agency — দ্রুত, সহজ ও বিশ্বস্ত Facebook Followers Service">
+<meta property="og:url" content="https://safecareads.github.io/follower/">
+<meta property="og:image" content="https://safecareads.github.io/follower/preview.jpg">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Safe Care — Facebook Follower Order Tracking">
+<meta name="twitter:description" content="Safe Care Advertising Agency — দ্রুত, সহজ ও বিশ্বস্ত Facebook Followers Service">
+<meta name="twitter:image" content="https://safecareads.github.io/follower/preview.jpg">
+
+<!-- ===== SAFE CARE SOCIAL MEDIA PREVIEW END ===== -->
+<!-- ===== SAFE CARE TAB ICON / FAVICON ===== -->
+
+<link rel="icon" type="image/png" href="https://safecareads.github.io/follower/favicon.png">
+<link rel="shortcut icon" type="image/png" href="https://safecareads.github.io/follower/favicon.png">
+<link rel="apple-touch-icon" href="https://safecareads.github.io/follower/favicon.png">
+
+<!-- ===== SAFE CARE TAB ICON / FAVICON END ===== -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Safe Care — Order Tracking">
+<meta name="theme-color" content="#0b8f88">
+<title>Safe Care — Order Tracking</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#0b8f88;--deep:#063d3b;--ink:#102a2a;--muted:#617474;--line:#dceceb}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Hind Siliguri",sans-serif;color:var(--ink);background:linear-gradient(180deg,#f9ffff,#f3fbfa 55%,#fff);min-height:100vh}
+.wrap{width:min(1180px,94%);margin:auto;padding:42px 0 60px}
+.brand{text-align:center;margin-bottom:24px}
+.brand h1{font-family:"Plus Jakarta Sans","Hind Siliguri",sans-serif;color:var(--deep);margin:0 0 5px;font-size:32px}
+.brand p{margin:0;color:var(--muted)}
+.tracking-card{width:min(680px,100%);margin:0 auto 28px;background:#fff;border:1px solid var(--line);border-radius:26px;padding:28px;box-shadow:0 20px 60px rgba(6,61,59,.10)}
+.tracking-card label{display:block;font-weight:700;margin-bottom:8px;font-size:18px}
+.tracking-card input{width:100%;border:1px solid #cfe2e0;background:#fbfefe;border-radius:13px;padding:14px;font:500 16px "Hind Siliguri",sans-serif;outline:none}
+.tracking-card input:focus{border-color:#6bc8c2;box-shadow:0 0 0 4px #e8f8f7}
+.track-btn{width:100%;margin-top:12px;border:0;cursor:pointer;padding:14px 20px;border-radius:13px;background:linear-gradient(135deg,var(--teal),#08716d);color:#fff;font:700 16px "Hind Siliguri",sans-serif}
+.hint{font-size:13px;color:var(--muted);margin-top:8px}
+.result{display:none;margin-top:18px;border:1px solid var(--line);border-radius:18px;padding:18px;background:#fbfefe}
+.result.show{display:block}
+.status{display:inline-block;padding:7px 13px;border-radius:999px;background:#e9faf7;color:#087443;font-weight:800;margin:8px 0 12px}
+.row{display:flex;justify-content:space-between;gap:18px;padding:9px 0;border-bottom:1px dashed #d8e8e6}
+.row:last-child{border-bottom:0}
+.row span:first-child{color:var(--muted)}
+.error{color:#b42318;background:#fff7f7;border:1px solid #fda4af;padding:12px;border-radius:12px;margin-top:16px;display:none}
+.error.show{display:block}
+.back{display:block;text-align:center;margin-top:18px;color:var(--teal);font-weight:700;text-decoration:none}
+
+.table-card{background:#fff;border:1px solid var(--line);border-radius:24px;box-shadow:0 16px 45px rgba(6,61,59,.08);overflow:hidden}
+.table-head{padding:20px 22px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:14px;align-items:center}
+.table-head h3{margin:0;color:var(--deep);font-size:22px}
+.table-head-right{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.updated{font-size:13px;color:var(--muted)}
+.refresh{border:0;cursor:pointer;padding:9px 13px;border-radius:11px;background:var(--deep);color:#fff;font:700 14px "Hind Siliguri",sans-serif}
+.table-wrap{overflow:auto}
+table{width:100%;border-collapse:collapse;min-width:980px}
+th,td{padding:13px 14px;text-align:left;border-bottom:1px solid #edf4f3;vertical-align:middle}
+th{background:#f7fcfb;color:#47605e;font-size:13px;white-space:nowrap;position:sticky;top:0;z-index:1}
+td{font-size:14px}
+tr:last-child td{border-bottom:0}
+tr.highlight td{background:#eafaf8}
+.order-id{font-weight:800;color:var(--deep);white-space:nowrap}
+.name{font-weight:700}
+.phone{white-space:nowrap}
+.page-link{display:inline-block;max-width:210px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--teal);font-weight:700;text-decoration:none}
+.followers{font-weight:800;white-space:nowrap}
+.amount{font-weight:800;white-space:nowrap}
+.status-pill{display:inline-block;padding:6px 10px;border-radius:999px;font-weight:800;font-size:12px;white-space:nowrap}
+.status-pill.progress{background:#fff6df;color:#8a5a00}
+.status-pill.done{background:#e8faf3;color:#087443}
+.empty,.server-error{padding:35px;text-align:center;color:var(--muted)}
+.server-error{color:#b42318}
+.loading{opacity:.65;pointer-events:none}
+@media(max-width:700px){
+ .wrap{padding-top:22px}
+ .brand h1{font-size:27px}
+ .tracking-card,.table-head{padding:20px}
+ .table-head{align-items:flex-start;flex-direction:column}
+}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="brand">
+    <h1>Safe Care</h1>
+    <p>Order Tracking</p>
+  </div>
+
+  <!-- TOP: individual Order ID tracking/search -->
+  <section class="tracking-card">
+    <label for="orderId">আপনার Order ID দিন</label>
+    <input id="orderId" type="text" placeholder="যেমন: SC-XXXX-XXXXXXXX" autocomplete="off">
+    <div class="hint">আপনার order submit হওয়ার পরে যে Order ID পেয়েছেন সেটি এখানে দিন।</div>
+    <button id="trackBtn" class="track-btn" type="button">অর্ডার ট্র্যাক করুন →</button>
+
+    <div id="error" class="error"></div>
+
+    <div id="result" class="result">
+      <strong>আপনার অর্ডারের বর্তমান অবস্থা</strong>
+      <div id="status" class="status">লোড হচ্ছে...</div>
+      <div class="row"><span>Order ID</span><b id="showOrderId">—</b></div>
+      <div class="row"><span>পরবর্তী আপডেট</span><b>এই পেজটি আবার খুলে দেখুন</b></div>
+    </div>
+  </section>
+
+  <!-- BELOW: continuous public order list -->
+  <section class="table-card">
+    <div class="table-head">
+      <div>
+        <h3>All Orders</h3>
+        <div id="totalBadge" class="updated">Total Orders: 0</div>
+      </div>
+      <div class="table-head-right">
+        <div id="updated" class="updated">আপডেট হচ্ছে...</div>
+        <button id="refreshBtn" class="refresh" type="button">↻ Refresh</button>
+      </div>
+    </div>
+    <div id="tableWrap" class="table-wrap">
+      <div class="empty">⏳ Order list লোড হচ্ছে...</div>
+    </div>
+  </section>
+
+  <a class="back" href="./">← অর্ডার পেজে ফিরে যান</a>
+</main>
+
+<script>
+const ENDPOINT='https://script.google.com/macros/s/AKfycbzvGgDL3IuOLbyndxntfGDNRsjctteGS_IrSd2nL9VfxieebW1AC8G_enjhEyck4RxlAw/exec';
+const ORDERS_URL='./orders.json';
+const LIVE_PUBLIC_ORDERS_ENDPOINT='https://script.google.com/macros/s/AKfycbzvGgDL3IuOLbyndxntfGDNRsjctteGS_IrSd2nL9VfxieebW1AC8G_enjhEyck4RxlAw/exec';
+
+const orderIdInput=document.getElementById('orderId');
+const trackBtn=document.getElementById('trackBtn');
+const resultBox=document.getElementById('result');
+const errorBox=document.getElementById('error');
+const statusBox=document.getElementById('status');
+const showOrderId=document.getElementById('showOrderId');
+
+const tableWrap=document.getElementById('tableWrap');
+const refreshBtn=document.getElementById('refreshBtn');
+const totalBadge=document.getElementById('totalBadge');
+const updated=document.getElementById('updated');
+
+let currentOrders=[];
+
+function esc(value){
+  return String(value==null?'':value)
+    .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')
+    .replace(/"/g,'&quot;').replace(/'/g,'&#039;');
+}
+function formatFollowers(n){
+  const x=Number(n||0);
+  if(x>=100000)return (x/100000).toLocaleString('en-US',{maximumFractionDigits:2})+' লক্ষ';
+  if(x>=1000)return (x/1000).toLocaleString('en-US',{maximumFractionDigits:2})+' হাজার';
+  return x.toLocaleString('en-US');
+}
+function formatAmount(n){return '৳ '+Number(n||0).toLocaleString('en-US');}
+
+function renderOrders(orders,highlightId){
+  currentOrders=Array.isArray(orders)?orders:[];
+  totalBadge.textContent='Total Orders: '+currentOrders.length;
+
+  if(!currentOrders.length){
+    tableWrap.innerHTML='<div class="empty">এখনো কোনো Order পাওয়া যায়নি।</div>';
+    return;
+  }
+
+  let html='<table><thead><tr>'+
+    '<th>Date / Time</th><th>Order ID</th><th>Customer Name</th><th>Mobile</th>'+
+    '<th>Page / Profile</th><th>Followers</th><th>Payment</th><th>Status</th>'+
+    '</tr></thead><tbody>';
+
+  currentOrders.forEach(function(o){
+    const done=/complete|completed|done/i.test(String(o.status||''));
+    const page=String(o.pageUrl||'').trim();
+    const oid=String(o.orderId||'');
+    const highlight=highlightId && oid.toLowerCase()===String(highlightId).toLowerCase();
+
+    html+='<tr class="'+(highlight?'highlight':'')+'" id="order-row-'+esc(oid)+'">'+
+      '<td>'+esc(o.timestamp||'—')+'</td>'+
+      '<td class="order-id">'+esc(o.orderId||'—')+'</td>'+
+      '<td class="name">'+esc(o.customerName||'—')+'</td>'+
+      '<td class="phone">'+esc(o.phone||'—')+'</td>'+
+      '<td>'+(page?'<a class="page-link" href="'+esc(page)+'" target="_blank" rel="noopener noreferrer" title="'+esc(page)+'">'+esc(page)+'</a>':'—')+'</td>'+
+      '<td class="followers">'+esc(formatFollowers(o.followers))+'</td>'+
+      '<td class="amount">'+esc(formatAmount(o.amount))+'</td>'+
+      '<td><span class="status-pill '+(done?'done':'progress')+'">'+(done?'✅ Completed':'🟢 In Progress')+'</span></td>'+
+      '</tr>';
+  });
+
+  html+='</tbody></table>';
+  tableWrap.innerHTML=html;
+
+  if(highlightId){
+    const row=tableWrap.querySelector('tr.highlight');
+    if(row) row.scrollIntoView({behavior:'smooth',block:'center'});
+  }
+}
+
+function showError(msg){
+  errorBox.textContent=msg;
+  errorBox.classList.add('show');
+  resultBox.classList.remove('show');
+}
+
+function showStatus(orderId,status){
+  errorBox.classList.remove('show');
+  resultBox.classList.add('show');
+  showOrderId.textContent=orderId;
+  statusBox.textContent=/complete|completed|done/i.test(String(status||'')) ? '✅ Completed' : '🟢 In Progress';
+  renderOrders(currentOrders,orderId);
+}
+
+/* Live public list loader:
+   orders.json is still the instant/static source, but Apps Script publicOrders
+   is checked in the background so a newly submitted order can appear before
+   the next GitHub Actions snapshot. If Apps Script is unavailable, the static
+   GitHub data remains visible. */
+function loadLivePublicOrders(){
+  return new Promise(function(resolve){
+    const callbackName='safeCarePublicOrders_'+Date.now()+'_'+Math.random().toString(36).slice(2,8);
+    const script=document.createElement('script');
+    let finished=false;
+    const timer=setTimeout(function(){
+      if(finished)return;
+      finished=true;
+      cleanup();
+      resolve(false);
+    },12000);
+
+    function cleanup(){
+      clearTimeout(timer);
+      try{delete window[callbackName]}catch(e){}
+      if(script.parentNode)script.parentNode.removeChild(script);
+    }
+
+    window[callbackName]=function(data){
+      if(finished)return;
+      finished=true;
+      const orders=Array.isArray(data&&data.orders)?data.orders:[];
+      if(data&&data.found===true){
+        renderOrders(orders,orderIdInput.value.trim());
+        const when=data.generatedAt
+          ? new Date(data.generatedAt).toLocaleTimeString('bn-BD')
+          : new Date().toLocaleTimeString('bn-BD');
+        updated.textContent='সর্বশেষ লাইভ আপডেট: '+when;
+        cleanup();
+        resolve(true);
+        return;
+      }
+      cleanup();
+      resolve(false);
+    };
+
+    script.async=true;
+    script.src=LIVE_PUBLIC_ORDERS_ENDPOINT+'?'+new URLSearchParams({
+      action:'publicOrders',
+      callback:callbackName,
+      _:String(Date.now())
+    }).toString();
+    script.onerror=function(){
+      if(finished)return;
+      finished=true;
+      cleanup();
+      resolve(false);
+    };
+    document.body.appendChild(script);
+  });
+}
+
+/* Main fast loader:
+   1) orders.json appears immediately
+   2) GitHub orders.json is refreshed with cache-busting
+   3) Apps Script publicOrders is checked in the background for the newest order */
+async function loadOrders(showLoading){
+  if(showLoading && !currentOrders.length){
+    tableWrap.innerHTML='<div class="empty">⏳ Order list লোড হচ্ছে...</div>';
+  }
+
+  try{
+    const response=await fetch(ORDERS_URL+'?v='+Date.now()+'-'+Math.random().toString(36).slice(2),{
+      method:'GET',
+      cache:'no-store',
+      headers:{'Accept':'application/json','Cache-Control':'no-cache','Pragma':'no-cache'}
+    });
+
+    if(!response.ok) throw new Error('HTTP '+response.status);
+
+    const data=await response.json();
+    const orders=Array.isArray(data.orders)?data.orders:[];
+
+    renderOrders(orders,orderIdInput.value.trim());
+    const when=data.generatedAt ? new Date(data.generatedAt).toLocaleTimeString('bn-BD') : new Date().toLocaleTimeString('bn-BD');
+    updated.textContent='সর্বশেষ snapshot: '+when;
+    /* Do not block the page on Apps Script. */
+    loadLivePublicOrders().catch(()=>{});
+  }catch(err){
+    /* If GitHub is temporarily unavailable, keep cached data visible. */
+    if(!currentOrders.length){
+      tableWrap.innerHTML='<div class="server-error">Order data এখন পাওয়া যাচ্ছে না। কিছুক্ষণ পরে আবার চেষ্টা করুন।</div>';
+      updated.textContent='ডাটা লোড করা যায়নি';
+    }else{
+      updated.textContent='আগের ডাটা দেখানো হচ্ছে';
+    }
+  }
+}
+
+/* Top Order ID search:
+   searches the already-loaded GitHub data first.
+   Only if the order is not found locally, it falls back to Apps Script. */
+function trackOrder(orderId){
+  orderId=String(orderId||'').trim();
+  if(!orderId){showError('আগে আপনার Order ID দিন।');return;}
+
+  const local=currentOrders.find(o=>String(o.orderId||'').toLowerCase()===orderId.toLowerCase());
+
+  if(local){
+    showStatus(orderId,local.status);
+    return;
+  }
+
+  errorBox.classList.remove('show');
+  resultBox.classList.add('show');
+  statusBox.textContent='⏳ যাচাই করা হচ্ছে...';
+  showOrderId.textContent=orderId;
+  trackBtn.classList.add('loading');
+  trackBtn.textContent='চেক করা হচ্ছে...';
+
+  const callbackName='safeCareTrack_'+Date.now();
+  let finished=false;
+
+  window[callbackName]=function(data){
+    if(finished)return;
+    finished=true;
+
+    if(data&&data.found){
+      showStatus(orderId,data.status||'In Progress');
+    }else{
+      showError('এই Order ID-এর কোনো তথ্য পাওয়া যায়নি। Order ID ঠিক আছে কিনা দেখুন।');
+    }
+    cleanup();
+  };
+
+  const script=document.createElement('script');
+  script.async=true;
+  script.src=ENDPOINT+'?'+new URLSearchParams({
+    action:'orderStatus',
+    orderId:orderId,
+    callback:callbackName
+  }).toString();
+
+  script.onerror=function(){
+    if(finished)return;
+    finished=true;
+    showError('এই Order ID এখনো public data-তে আসেনি। কিছুক্ষণ পরে আবার চেষ্টা করুন।');
+    cleanup();
+  };
+
+  function cleanup(){
+    trackBtn.classList.remove('loading');
+    trackBtn.textContent='অর্ডার ট্র্যাক করুন →';
+    try{delete window[callbackName]}catch(e){}
+    if(script.parentNode)script.parentNode.removeChild(script);
+  }
+
+  document.body.appendChild(script);
+}
+
+trackBtn.addEventListener('click',()=>trackOrder(orderIdInput.value));
+orderIdInput.addEventListener('keydown',e=>{
+  if(e.key==='Enter')trackOrder(orderIdInput.value);
+});
+
+refreshBtn.addEventListener('click',()=>{
+  refreshBtn.classList.add('loading');
+  refreshBtn.textContent='Loading...';
+  Promise.allSettled([
+    loadOrders(false),
+    loadLivePublicOrders()
+  ]).finally(()=>{
+    refreshBtn.classList.remove('loading');
+    refreshBtn.textContent='↻ Refresh';
+  });
+});
+
+/* Always load the latest public snapshot from GitHub. No localStorage cache is used. */
+loadOrders(true);
+loadLivePublicOrders().catch(()=>{});
+
+/* Background refresh every 60 seconds. */
+setInterval(()=>{ loadOrders(false); loadLivePublicOrders(); },60000);
+
+/* If opened from the order-success tracking link:
+   order-tracking.html?order=SC-... */
+const params=new URLSearchParams(location.search);
+const initialOrder=params.get('order');
+if(initialOrder){
+  orderIdInput.value=initialOrder;
+  trackOrder(initialOrder);
+}
+</script>
+</body>
+</html>
